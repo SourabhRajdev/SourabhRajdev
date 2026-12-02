@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1040" height="470" viewBox="0 0 1040 470">
+<style>
+.n{font-family:'Segoe UI','Helvetica Neue','Helvetica','Arial',sans-serif;font-size:15px;font-weight:700;fill:#1F1F1F;text-anchor:middle}
+.s{font-family:'Segoe UI','Helvetica Neue','Helvetica','Arial',sans-serif;font-size:12px;fill:#7A746A;text-anchor:middle}
+.d{font-family:'Segoe UI','Helvetica Neue','Helvetica','Arial',sans-serif;font-size:11px;font-weight:700;letter-spacing:1.5px;text-anchor:middle}
+.pulse{animation:pu 1.8s ease-out infinite;transform-box:fill-box;transform-origin:center}
+@keyframes pu{0%{transform:scale(1);opacity:.8}100%{transform:scale(2.4);opacity:0}}
+.draw{stroke-dasharray:1400;stroke-dashoffset:1400;animation:dr 2.2s ease-out .2s forwards}
+@keyframes dr{to{stroke-dashoffset:0}}
+</style>
+<rect x="1" y="1" width="1038" height="468" rx="16" fill="#FAF8F3" stroke="#E4DED2" stroke-width="1.5"/>
+
+<text x="32" y="48" font-family="'Segoe UI','Helvetica Neue','Helvetica','Arial',sans-serif" font-size="22" font-weight="800" letter-spacing="4" fill="#1F1F1F">ROUTE MAP</text>
+<text x="32" y="70" font-family="'Segoe UI','Helvetica Neue','Helvetica','Arial',sans-serif" font-size="12" fill="#7A746A">Two lines. One terminal station.</text>
+<g font-family="'Segoe UI','Helvetica Neue','Helvetica','Arial',sans-serif" font-size="12" fill="#4A4A4A"><rect x="790" y="36" width="26" height="6" rx="3" fill="#D21F3C"/><text x="824" y="43">Career line</text><rect x="910" y="36" width="26" height="6" rx="3" fill="#2E9E4F"/><text x="944" y="43">Projects line</text></g>
+<path d="M 60 170 L 760 170 C 870 170 895 270 935 270" fill="none" stroke="#D21F3C" stroke-opacity=".12" stroke-width="10" stroke-linecap="round"/>
+<path class="draw" d="M 60 170 L 760 170 C 870 170 895 270 935 270" fill="none" stroke="#D21F3C" stroke-width="10" stroke-linecap="round"/>
+<path d="M 60 370 L 760 370 C 870 370 895 270 935 270" fill="none" stroke="#2E9E4F" stroke-opacity=".12" stroke-width="10" stroke-linecap="round"/>
+<path class="draw" d="M 60 370 L 760 370 C 870 370 895 270 935 270" fill="none" stroke="#2E9E4F" stroke-width="10" stroke-linecap="round"/>
+<text x="110" y="120" class="d" fill="#D21F3C">DEC 2024</text>
+<text x="110" y="142" class="n">Outlier</text>
+<circle cx="110" cy="170" r="9" fill="#FFFFFF" stroke="#1F1F1F" stroke-width="4"/>
+<text x="110" y="204" class="s">ML Engineer</text>
+<text x="260" y="120" class="d" fill="#D21F3C">MAY 2025</text>
+<text x="260" y="142" class="n">TERI</text>
+<circle cx="260" cy="170" r="9" fill="#FFFFFF" stroke="#1F1F1F" stroke-width="4"/>
+<text x="260" y="204" class="s">SWE Intern</text>
+<text x="410" y="120" class="d" fill="#D21F3C">AUG 2025</text>
+<text x="410" y="142" class="n">Denicx</text>
+<circle cx="410" cy="170" r="9" fill="#FFFFFF" stroke="#1F1F1F" stroke-width="4"/>
+<text x="410" y="204" class="s">Software Engineer</text>
+<text x="560" y="120" class="d" fill="#D21F3C">JUL 2026</text>
+<text x="560" y="142" class="n">Handshake</text>
+<circle cx="560" cy="170" r="9" fill="#FFFFFF" stroke="#1F1F1F" stroke-width="4"/>
+<text x="560" y="204" class="s">AI Evaluation</text>
+<text x="710" y="120" class="d" fill="#D21F3C">OCT 2026</text>
+<text x="710" y="142" class="n">Mercor</text>
+<circle cx="710" cy="170" r="9" fill="#FFFFFF" stroke="#1F1F1F" stroke-width="4"/>
+<text x="710" y="204" class="s">AI Training</text>
+<text x="140" y="342" class="n">The Daily Affairs</text>
+<circle cx="140" cy="370" r="9" fill="#FFFFFF" stroke="#1F1F1F" stroke-width="4"/>
+<text x="140" y="404" class="s">AI news platform</text>
+<text x="320" y="342" class="n">AI Expeditor</text>
+<circle cx="320" cy="370" r="9" fill="#FFFFFF" stroke="#1F1F1F" stroke-width="4"/>
+<text x="320" y="404" class="s">Procurement agent</text>
+<text x="500" y="342" class="n">Polymarket Intelligence</text>
+<circle cx="500" cy="370" r="9" fill="#FFFFFF" stroke="#1F1F1F" stroke-width="4"/>
+<text x="500" y="404" class="s">Market dashboard</text>
+<text x="680" y="342" class="n">ATLAS</text>
+<circle cx="680" cy="370" r="9" fill="#FFFFFF" stroke="#1F1F1F" stroke-width="4"/>
+<text x="680" y="404" class="s">macOS AI agent</text>
+<circle class="pulse" cx="935" cy="270" r="16" fill="none" stroke="#B5651D" stroke-width="3"/>
+<circle cx="935" cy="270" r="16" fill="#FFFFFF" stroke="#1F1F1F" stroke-width="5"/>
+<circle cx="935" cy="270" r="6" fill="#B5651D"/>
+<text x="935" y="234" class="d" fill="#B5651D">NEXT STOP</text>
+<text x="935" y="314" class="n">Your team</text>
+<text x="935" y="332" class="s">Dubai or remote</text>
+<g opacity="0"><set attributeName="opacity" to="1" begin="0s" fill="freeze"/><rect x="-17" y="-8" width="34" height="16" rx="7" fill="#D21F3C" stroke="#FAF8F3" stroke-width="2"/><rect x="-11" y="-4" width="6" height="6" rx="1.5" fill="#FFFFFF"/><rect x="-3" y="-4" width="6" height="6" rx="1.5" fill="#FFFFFF"/><rect x="5" y="-4" width="6" height="6" rx="1.5" fill="#FFFFFF"/><animateMotion dur="9s" begin="0s" repeatCount="indefinite" rotate="auto" path="M 60 170 L 760 170 C 870 170 895 270 935 270" keyPoints="0;0;1;1" keyTimes="0;0.267;0.88;1" calcMode="linear"/></g>
+<g opacity="0"><set attributeName="opacity" to="1" begin="0s" fill="freeze"/><rect x="-17" y="-8" width="34" height="16" rx="7" fill="#2E9E4F" stroke="#FAF8F3" stroke-width="2"/><rect x="-11" y="-4" width="6" height="6" rx="1.5" fill="#FFFFFF"/><rect x="-3" y="-4" width="6" height="6" rx="1.5" fill="#FFFFFF"/><rect x="5" y="-4" width="6" height="6" rx="1.5" fill="#FFFFFF"/><animateMotion dur="10s" begin="0s" repeatCount="indefinite" rotate="auto" path="M 60 370 L 760 370 C 870 370 895 270 935 270" keyPoints="0;0;1;1" keyTimes="0;0.340;0.88;1" calcMode="linear"/></g>
+</svg>
