@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/departures.svg" width="100%" alt="Departures board for Sourabh Rajdev, Software Engineer in Dubai" />
+  <img src="assets/board.svg" width="100%" alt="Departures board for Sourabh Rajdev, Software Engineer in Dubai" />
 </p>
 
 <p align="center">
@@ -10,7 +10,7 @@
 <br/>
 
 <p align="center">
-  <img src="assets/route-map.svg" width="100%" alt="Route map: career line and projects line" />
+  <img src="assets/route.svg" width="100%" alt="Route map: career line and projects line" />
 </p>
 
 <details>
@@ -72,7 +72,7 @@ B.Tech CSE, VIT Bhopal University, 2026.
 <br/>
 
 <a href="https://www.linkedin.com/in/sourabh-rajdev/">
-  <img src="assets/boarding-pass.svg" width="100%" alt="Boarding pass with contact details" />
+  <img src="assets/pass.svg" width="100%" alt="Boarding pass with contact details" />
 </a>
 
 <p align="center"><sub>Click the boarding pass to open my LinkedIn.</sub></p>
