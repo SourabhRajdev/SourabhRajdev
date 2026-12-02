@@ -7,13 +7,14 @@
 @keyframes fl{0%{transform:translateX(0)}50%{transform:translateX(14px)}100%{transform:translateX(0)}}
 </style>
 <mask id="m"><rect width="1040" height="270" rx="18" fill="#fff"/><circle cx="715" cy="0" r="14" fill="#000"/><circle cx="715" cy="270" r="14" fill="#000"/></mask>
-<rect width="1040" height="270" rx="18" fill="#F7F3EA" mask="url(#m)"/>
-<rect width="715" height="54" fill="#0d1117" mask="url(#m)"/>
-<rect x="715" width="325" height="54" fill="#FFB000" mask="url(#m)"/>
-<text x="32" y="35" font-family="'Segoe UI','Helvetica Neue','Helvetica','Arial',sans-serif" font-size="15" font-weight="800" letter-spacing="5" fill="#F7F3EA">BOARDING PASS</text>
-<text x="683" y="35" font-family="'Segoe UI','Helvetica Neue','Helvetica','Arial',sans-serif" font-size="12" font-weight="700" letter-spacing="3" fill="#8b949e" text-anchor="end">ONE WAY</text>
-<text x="743" y="35" font-family="'Segoe UI','Helvetica Neue','Helvetica','Arial',sans-serif" font-size="13" font-weight="800" letter-spacing="4" fill="#111">CONNECT</text>
-<line x1="715" x2="715" y1="18" y2="252" stroke="#c9c2b2" stroke-width="2" stroke-dasharray="6 7"/>
+<rect width="1040" height="270" rx="18" fill="#FAF8F3" mask="url(#m)"/>
+<rect x="1" y="1" width="1038" height="268" rx="18" fill="none" stroke="#E4DED2" stroke-width="1.5" mask="url(#m)"/>
+<rect width="715" height="54" fill="#EFEAE0" mask="url(#m)"/><line x1="0" x2="1040" y1="54" y2="54" stroke="#E4DED2"/>
+<rect x="715" width="325" height="54" fill="#F3E2C2" mask="url(#m)"/>
+<text x="32" y="35" font-family="'Segoe UI','Helvetica Neue','Helvetica','Arial',sans-serif" font-size="15" font-weight="800" letter-spacing="5" fill="#1F1F1F">BOARDING PASS</text>
+<text x="683" y="35" font-family="'Segoe UI','Helvetica Neue','Helvetica','Arial',sans-serif" font-size="12" font-weight="700" letter-spacing="3" fill="#8A847A" text-anchor="end">ONE WAY</text>
+<text x="743" y="35" font-family="'Segoe UI','Helvetica Neue','Helvetica','Arial',sans-serif" font-size="13" font-weight="800" letter-spacing="4" fill="#7A4A12">CONNECT</text>
+<line x1="715" x2="715" y1="18" y2="252" stroke="#D6CFBF" stroke-width="2" stroke-dasharray="6 7"/>
 <text x="32" y="92" class="l">FROM</text><text x="32" y="140" class="big">IDR</text><text x="34" y="162" class="v" font-size="13" fill="#555">Indore</text>
 <text x="300" y="92" class="l">TO</text><text x="300" y="140" class="big">DXB</text><text x="302" y="162" class="v" font-size="13" fill="#555">Dubai</text>
 <line x1="150" x2="280" y1="124" y2="124" stroke="#c9c2b2" stroke-width="2" stroke-dasharray="3 6"/>
