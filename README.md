@@ -1,105 +1,82 @@
-<p align="center">
-  <img src="https://raw.githubusercontent.com/SourabhRajdev/SourabhRajdev/main/sourabhrajdevgithubnvidia.png" width="100%" />
-</p>
+# Sourabh Rajdev
 
-</p>
+Software Engineer. Backend, distributed systems and AI agents. Dubai, UAE.
 
-<h3 align="center">Software Engineering • AI Systems • Distributed Infrastructure</h3>
+## Summary
 
-<br/>
+I build backend systems and AI agents.
+I deploy production services on AWS.
+I design and evaluate tasks for AI training and LLM evaluation.
 
-<!-- Intro -->
-<p align="center">
-Building production-grade systems focused on automation, scale, and reliability
-</p>
+## Experience
 
-<br/>
+**Mercor** | Software Engineering Expert, AI Training (Contract) | Oct 2026
 
-<!-- About -->
-<h3>About</h3>
+- Recorded engineering workflows with voice narration as training data for AI agents.
+- Explained the technical decisions in each workflow.
 
-<p>
-Software Development Engineer with experience across AI systems, distributed architectures, and high-performance backend systems.
-</p>
+**Handshake** | Contract Software Engineer, AI Evaluation | Jul 2026 to Oct 2026
 
-<p>
-Worked on production systems handling millions of tokens, real-time workflows, and automation pipelines across multiple organizations.
-</p>
+- Designed 300+ terminal-based tasks for embedded firmware, signal processing, distributed systems and file formats.
+- Built verified reference solutions and test suites that resist reward hacking.
+- Reviewed submissions and documented defects in approximately 90% of them.
 
-<br/>
+**Denicx** | Software Engineer | Aug 2025 to Jun 2026
 
-<!-- Impact -->
-<h3>Impact</h3>
+- Promoted from Junior Software Engineer in Feb 2026.
+- Built and launched a multi-tenant SaaS communications platform in a team of two, in two months.
+- Implemented tenant isolation, RBAC, Stripe billing and unified WhatsApp, Telegram and email inboxes.
+- Deployed a production voice service on AWS ECS Fargate, ALB and Twilio streaming.
+- Reduced voice response time to less than 0.4 s with a streaming architecture.
+- Built CRM integrations, API automations and AI-based task routing.
 
-<ul>
-  <li>Processed <b>6.4M+ tokens/month</b> through AI pipelines with <b>99.5% reliability</b></li>
-  <li>Reduced operational workload by <b>50%+</b> via automation systems</li>
-  <li>Improved system performance by <b>2–3x</b> through optimization and caching</li>
-  <li>Built distributed systems with real-time event processing and recovery mechanisms</li>
-</ul>
+**TERI** | Software Engineer Intern | May 2025 to Jul 2025
 
-<br/>
+- Reduced the run time of a PostgreSQL query from 45 s to 8 s.
+- Reduced incident resolution time by 35% with AWS CloudWatch.
+- Built Python and Apache Spark pipelines for five data sources.
 
-<!-- Experience -->
-<h3>Experience</h3>
+**Outlier** | Machine Learning Engineer (Freelance) | Dec 2024 to Mar 2025
 
-<ul>
-  <li><b>Software Development Engineer</b> — Denicx</li>
-  <li><b>Machine Learning Engineering Intern</b> — Outlier AI</li>
-  <li><b>Software Engineering Intern</b> — TERI</li>
-</ul>
+- Built a Python framework to detect LLM hallucinations.
+- Fixed 25+ failure modes in LLM output.
+- Improved LLM output reliability by 18%.
 
-<br/>
+## Projects
 
-<!-- Systems -->
-<h3>Systems Built</h3>
+**AI Expeditor**<br>
+An autonomous procurement agent. It handles 500+ active orders at 3,600 events per hour. Stack: AWS Lambda, SQS, DynamoDB.
 
-<ul>
-  <li>Event-driven AI pipelines (Pub/Sub, Cloud Functions)</li>
-  <li>Task routing systems using scheduling + priority queues</li>
-  <li>Full-stack automation (CRM, APIs, workflow orchestration)</li>
-  <li>High-performance backend systems (Redis, indexing, query optimization)</li>
-</ul>
+**[Polymarket Intelligence](https://github.com/SourabhRajdev/polymarket)**<br>
+A real-time dashboard. It ranks 10,000+ prediction markets every 30 s. It uses concurrent pipelines and 15+ REST APIs.
 
-<br/>
+**The Daily Affairs**<br>
+An AI news platform. It had 3,000+ visitors from 120+ countries. Its Instagram reels had 20M+ views.
 
-<!-- Tech -->
-<h3>Stack</h3>
+**[ATLAS](https://github.com/SourabhRajdev/ATLAS)**<br>
+A local-first personal AI agent for macOS. Work in progress.
 
-<p align="center">
-<img src="https://skillicons.dev/icons?i=java,python,ts,nodejs,react,postgres,redis,docker,kubernetes,aws,gcp" />
-</p>
+## Skills
 
-<br/>
+| Area | Tools |
+| --- | --- |
+| Languages | Python, TypeScript, SQL |
+| Frameworks | Node.js, NestJS, FastAPI, React |
+| Data | PostgreSQL, Firestore, Redis, Apache Spark |
+| Cloud | AWS (ECS Fargate, ALB, Lambda, SQS, DynamoDB, CloudWatch), Google Cloud, Docker, CI/CD |
+| Integrations | REST APIs, webhooks, Twilio voice streaming, WhatsApp, Telegram, Stripe |
+| AI | AI agents, LLM evaluation |
 
-<!-- Stats -->
-<h3>GitHub</h3>
+## Certifications
 
-<img src="https://github-readme-stats-sigma-five.vercel.app/api?username=sourabhrajdev&show_icons=true" />
-<br/>
+- Oracle Cloud Infrastructure DevOps Professional
+- Oracle Cloud Infrastructure Generative AI Professional
 
-<!-- Connect -->
-<h3>Connect</h3>
+## Education
 
-<p align="center">
-<a href="https://www.linkedin.com/in/sourabh-rajdev/">
-  <img src="https://skillicons.dev/icons?i=linkedin" height="40"/>
-</a>
-<a href="mailto:sourabhrajdev25@gmail.com">
-  <img src="https://skillicons.dev/icons?i=gmail" height="40"/>
-</a>
-<a href="https://leetcode.com/sourabhrajdev_">
-  <img src="https://skillicons.dev/icons?i=leetcode" height="40"/>
-</a>
-</p>
+B.Tech, Computer Science and Engineering. VIT Bhopal University, 2022 to 2026.
 
-<br/>
+## Contact
 
-<p align="center">
-<i>Focused on building systems that scale and operate in the real world</i>
-</p>
-
-<!-- Footer -->
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&height=100&section=footer&color=0:0f2027,50:203a43,100:2c5364"/>
-</p>
+- LinkedIn: [linkedin.com/in/sourabh-rajdev](https://www.linkedin.com/in/sourabh-rajdev/)
+- Email: [sourabhrajdev25@gmail.com](mailto:sourabhrajdev25@gmail.com)
